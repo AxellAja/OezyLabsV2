@@ -1,0 +1,128 @@
+{
+ "updated": "2026-12-18 08:59 UTC",
+ "providers": {
+  "lol": {
+   "pages": 81,
+   "errors": 549,
+   "endpoints": 555,
+   "contoh": [
+    "/api/agedetect",
+    "/api/akinator/answer",
+    "/api/akinator/back",
+    "/api/akinator/end",
+    "/api/badboy"
+   ],
+   "err_contoh": [
+    "https://api.lolhuman.xyz/feature/image-processing/zombie-effect -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/image-processing/bubble-chat -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/image-processing/wanted -> HTTPError 429"
+   ]
+  },
+  "gen": {
+   "pages": 150,
+   "errors": 3,
+   "endpoints": 755,
+   "contoh": [
+    "/api/ai/acloud",
+    "/api/ai/ai-detector",
+    "/api/ai/ai-hat",
+    "/api/ai/ai4chat",
+    "/api/ai/aibaby"
+   ],
+   "err_contoh": [
+    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404",
+    "https://api.gencipta.com/id/status -> HTTPError 404",
+    "https://api.gencipta.com/_next/static/chunks/${a} -> HTTPError 404"
+   ]
+  },
+  "fgsi": {
+   "pages": 0,
+   "errors": 1,
+   "endpoints": 0,
+   "contoh": [],
+   "err_contoh": [
+    "https://fgsi.dpdns.org/feature/all -> URLError "
+   ],
+   "dipakai": "data lama (0)"
+  },
+  "nex": {
+   "pages": 23,
+   "errors": 1,
+   "endpoints": 361,
+   "contoh": [
+    "/ai/Natalie",
+    "/ai/alisia",
+    "/ai/andisearch",
+    "/ai/bypass",
+    "/ai/chatgpt"
+   ],
+   "err_contoh": [
+    "https://api.nexray.eu.cc/introduction -> HTTPError 404"
+   ]
+  },
+  "neo": {
+   "pages": 31,
+   "errors": 1,
+   "endpoints": 0,
+   "contoh": [],
+   "err_contoh": [
+    "https://api.neoxr.eu/cdn-cgi/l/email-protection -> HTTPError 404"
+   ],
+   "dipakai": "data lama (0)"
+  },
+  "ana": {
+   "pages": 11,
+   "errors": 0,
+   "endpoints": 0,
+   "contoh": [],
+   "err_contoh": [],
+   "sample": [
+    "https://anabot.my.id/docs",
+    " for a Bible verse or topic.\"},{\"name\":\"apikey\",\"type\":\"text\",\"required\":true,\"default\":\"freeApikey\",\"description\":\"\\nAPI key for authentication.\"}]},{\"id\":\"aio\",\"name\":\"All In One Downloader\",\"category\":\"Downloader\",\"method\":\"GET\",\"path\":\"/api/download/aio\",\"params\":[{\"name\":\"url\",\"type\":\"text\",\"required\":true,\"placeholder\":\"Example: URL Spotify, TikTok, IG, etc.\",\"default\":\"\",\"description\":\"\\nThe URL of the media content to download.\"},{\"name\":\"apikey\",\"type\":\"text\",\"required\":true,\"default\":\"freeApikey\",\"description\":\"\\nAPI key for authentication.\"}]},{\"id\":\"andisearch\",\"name\":\"Andi\",\"category\":\"AI\",\"method\":\"GET\",\"path\":\"/api/ai/andisearch\",\"params\":[{\"name\":\"prompt\",\"type\":\"text\",\"requi"
+   ],
+   "dipakai": "data lama (390)"
+  },
+  "cld": {
+   "pages": 0,
+   "errors": 1,
+   "endpoints": 0,
+   "contoh": [],
+   "err_contoh": [
+    "https://api-cloud.my.id/ -> HTTPError 403"
+   ],
+   "dipakai": "data lama (0)"
+  },
+  "faa": {
+   "pages": 0,
+   "errors": 1,
+   "endpoints": 0,
+   "contoh": [],
+   "err_contoh": [
+    "https://api-faa.my.id/ -> HTTPError 403"
+   ],
+   "dipakai": "data lama (0)"
+  },
+  "rin": {
+   "pages": 0,
+   "errors": 1,
+   "endpoints": 0,
+   "contoh": [],
+   "err_contoh": [
+    "https://apiii-xrina.my.id/docs -> HTTPError 403"
+   ],
+   "dipakai": "data lama (0)"
+  },
+  "vel": {
+   "pages": 150,
+   "errors": 0,
+   "endpoints": 0,
+   "contoh": [],
+   "err_contoh": [],
+   "sample": [
+    "https://velyn.hto.lol/dashboard/apis",
+    "konUp94uPwMR6SBLfEmor_rLJMMZrgn4ONCwpj7oyo\\\",\\n      \\\"type\\\": \\\"MP3\\\"\\n    }\\n  ]\\n}\"])</script><script>self.__next_f.push([1,\"c:Tf87,\"])</script><script>self.__next_f.push([1,\"{\\n  \\\"id\\\": 7503911686714183000,\\n  \\\"title\\\": \\\"kane gini di gabungin coi😋 collab w @fordan_ganzz915  #pequcpreset #fyp #presetalightmotion \\\",\\n  \\\"url\\\": \\\"https://www.tiktok.com/@pequc_presetz/video/7503911686714182918?_t=ZS-8wJznC7wfZN\\u0026_r=1\\\",\\n  \\\"created_at\\\": \\\"13 Mei 2025, 19:49\\\",\\n  \\\"stats\\\": {\\n    \\\"likeCount\\\": 6502,\\n    \\\"commentCount\\\": 95,\\n    \\\"shareCount\\\": 327,\\n    \\\"playCount\\\": \\\"64.6 K\\\",\\n    \\\"saveCount\\\": 1956\\n  },\\n  \\\"video\\\": {\\n    \\\"noWatermark\\\": \\\"https://v16m-default.tikto"
+   ],
+   "dipakai": "data lama (1)"
+  }
+ }
+}

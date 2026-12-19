@@ -1,0 +1,10 @@
+{
+  "name": "OezyLabs — API Workspace",
+  "short_name": "OezyLabs",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#13283d",
+  "theme_color": "#102e58",
+  "icons": [{"src": "logo.png", "sizes": "256x256", "type": "image/png"}]
+}
