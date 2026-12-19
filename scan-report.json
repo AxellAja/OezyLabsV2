@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 08:59 UTC",
+ "updated": "2026-12-19 14:23 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,9 +13,9 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/image-processing/zombie-effect -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/image-processing/bubble-chat -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/image-processing/wanted -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/movie-story/webtoon -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/movie-story/lk21 -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/movie-story/cerpen -> HTTPError 429"
    ]
   },
   "gen": {
