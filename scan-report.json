@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 09:00 UTC",
+ "updated": "2026-12-21 10:07 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,14 +13,14 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/image-creator/ttp -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/image-creator/good-girl-sertifikat -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/image-creator/receipt-creator -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/random-image/yeet -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/random-image/estetic-picture -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/random-image/slap -> HTTPError 429"
    ]
   },
   "gen": {
    "pages": 150,
-   "errors": 1,
+   "errors": 0,
    "endpoints": 755,
    "contoh": [
     "/api/ai/acloud",
@@ -29,9 +29,7 @@
     "/api/ai/ai4chat",
     "/api/ai/aibaby"
    ],
-   "err_contoh": [
-    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404"
-   ]
+   "err_contoh": []
   },
   "fgsi": {
    "pages": 0,
@@ -46,7 +44,7 @@
   "nex": {
    "pages": 23,
    "errors": 1,
-   "endpoints": 360,
+   "endpoints": 361,
    "contoh": [
     "/ai/Natalie",
     "/ai/alisia",
