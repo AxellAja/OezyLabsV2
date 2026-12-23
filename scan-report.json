@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 09:52 UTC",
+ "updated": "2026-12-23 09:37 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,9 +13,9 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/textprome/box-3d -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/textprome/bokeh -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/textprome/pornhub -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/ephoto360/galaxy-style -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/ephoto360/fps-logo -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/ephoto360/juventus-shirt -> HTTPError 429"
    ]
   },
   "gen": {
@@ -92,8 +92,8 @@
     "/plugin-ai"
    ],
    "err_contoh": [
-    "https://api-cloud.my.id/$2 -> HTTPError 404",
-    "https://api-cloud.my.id/a/${esc(src)} -> HTTPError 404"
+    "https://api-cloud.my.id/a/${esc(src)} -> HTTPError 404",
+    "https://api-cloud.my.id/$2 -> HTTPError 404"
    ],
    "sample": [
     "https://api-cloud.my.id/feedback",
@@ -128,7 +128,7 @@
    "err_contoh": [],
    "sample": [
     "https://velyn.hto.lol/dashboard/apis",
-    "konUp94uPwMR6SBLfEmor_rLJMMZrgn4ONCwpj7oyo\\\",\\n      \\\"type\\\": \\\"MP3\\\"\\n    }\\n  ]\\n}\"])</script><script>self.__next_f.push([1,\"c:Tf87,\"])</script><script>self.__next_f.push([1,\"{\\n  \\\"id\\\": 7503911686714183000,\\n  \\\"title\\\": \\\"kane gini di gabungin coi😋 collab w @fordan_ganzz915  #pequcpreset #fyp #presetalightmotion \\\",\\n  \\\"url\\\": \\\"https://www.tiktok.com/@pequc_presetz/video/7503911686714182918?_t=ZS-8wJznC7wfZN\\u0026_r=1\\\",\\n  \\\"created_at\\\": \\\"13 Mei 2025, 19:49\\\",\\n  \\\"stats\\\": {\\n    \\\"likeCount\\\": 6502,\\n    \\\"commentCount\\\": 95,\\n    \\\"shareCount\\\": 327,\\n    \\\"playCount\\\": \\\"64.6 K\\\",\\n    \\\"saveCount\\\": 1956\\n  },\\n  \\\"video\\\": {\\n    \\\"noWatermark\\\": \\\"https://v16m-default.tikto"
+    "konUp94uPwMR6SBLfEmor_rLJMMZrgn4ONCwpj7oyo\\\",\\n      \\\"type\\\": \\\"MP3\\\"\\n    }\\n  ]\\n}\"])</script><script>self.__next_f.push([1,\"d:Tf87,\"])</script><script>self.__next_f.push([1,\"{\\n  \\\"id\\\": 7503911686714183000,\\n  \\\"title\\\": \\\"kane gini di gabungin coi😋 collab w @fordan_ganzz915  #pequcpreset #fyp #presetalightmotion \\\",\\n  \\\"url\\\": \\\"https://www.tiktok.com/@pequc_presetz/video/7503911686714182918?_t=ZS-8wJznC7wfZN\\u0026_r=1\\\",\\n  \\\"created_at\\\": \\\"13 Mei 2025, 19:49\\\",\\n  \\\"stats\\\": {\\n    \\\"likeCount\\\": 6502,\\n    \\\"commentCount\\\": 95,\\n    \\\"shareCount\\\": 327,\\n    \\\"playCount\\\": \\\"64.6 K\\\",\\n    \\\"saveCount\\\": 1956\\n  },\\n  \\\"video\\\": {\\n    \\\"noWatermark\\\": \\\"https://v16m-default.tikto"
    ],
    "dipakai": "data lama (1)"
   }
