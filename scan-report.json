@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 10:14 UTC",
+ "updated": "2027-01-01 10:43 UTC",
  "providers": {
   "lol": {
    "pages": 81,
@@ -13,14 +13,14 @@
     "/api/badboy"
    ],
    "err_contoh": [
-    "https://api.lolhuman.xyz/feature/random-image/bonk -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/photooxy/banner-lol -> HTTPError 429",
-    "https://api.lolhuman.xyz/feature/textprome/blackpink -> HTTPError 429"
+    "https://api.lolhuman.xyz/feature/entertainment/cak-lontong -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/entertainment/random-bahasa -> HTTPError 429",
+    "https://api.lolhuman.xyz/feature/entertainment/tebak-unsur-kimia -> HTTPError 429"
    ]
   },
   "gen": {
    "pages": 150,
-   "errors": 2,
+   "errors": 3,
    "endpoints": 755,
    "contoh": [
     "/api/ai/acloud",
@@ -30,8 +30,9 @@
     "/api/ai/aibaby"
    ],
    "err_contoh": [
-    "https://api.gencipta.com/_next/static/chunks/${e} -> HTTPError 404",
-    "https://api.gencipta.com/_next/static/chunks/${t} -> HTTPError 404"
+    "https://api.gencipta.com/cdn-cgi/l/email-protection -> HTTPError 404",
+    "https://api.gencipta.com/_next/static/chunks/${a} -> HTTPError 404",
+    "https://api.gencipta.com/id/status -> HTTPError 404"
    ]
   },
   "fgsi": {
@@ -52,7 +53,7 @@
    "err_contoh": [],
    "sample": [
     "https://api.nexray.eu.cc/category",
-    "\"key\":21},\"\\u002Fdownloader\\u002Fthreads\",\"Threads\",\"Download Threads content\",[1072],{\"name\":256,\"type\":17,\"required\":18,\"description\":19,\"example\":1073},\"https:\\u002F\\u002Fwww.threads.net\\u002F@xxx\\u002Fpost\\u002Fxxx\",{\"path\":1075,\"method\":10,\"name\":1076,\"category\":877,\"description\":1077,\"fields\":1078,\"active\":18,\"key\":21},\"\\u002Fdownloader\\u002Ftiktok\",\"TikTok\",\"Download video\\u002Ffoto dari TikTok\",[1079],{\"name\":256,\"type\":17,\"required\":18,\"description\":19,\"example\":1080},\"https:\\u002F\\u002Fvt.tiktok.com\\u002Fxxx\\u002F\",{\"path\":1082,\"method\":10,\"name\":1083,\"category\":877,\"description\":1084,\"fields\":1085,\"active\":18,\"key\":21},\"\\u002Fdownloader\\u002Ftwitter\",\"Twitter\",\"Download Twitter (X"
+    "6},\"\\u002Fdownloader\\u002Fspotifyplay\",\"Spotify Play\",{\"path\":486,\"method\":84,\"name\":487,\"category\":412,\"active\":16},\"\\u002Fdownloader\\u002Fterabox\",\"Terabox\",{\"path\":489,\"method\":84,\"name\":490,\"category\":412,\"active\":16},\"\\u002Fdownloader\\u002Fthreads\",\"Threads\",{\"path\":492,\"method\":84,\"name\":493,\"category\":412,\"active\":16},\"\\u002Fdownloader\\u002Ftiktok\",\"TikTok\",{\"path\":495,\"method\":84,\"name\":496,\"category\":412,\"active\":16},\"\\u002Fdownloader\\u002Ftwitter\",\"Twitter\",{\"path\":498,\"method\":84,\"name\":499,\"category\":412,\"active\":16},\"\\u002Fdownloader\\u002Fv1\\u002Finstagram\",\"Instagram v1\",{\"path\":501,\"method\":84,\"name\":502,\"category\":412,\"active\":503},\"\\u002Fdownloader\\u002Fv1\\u002Fytmp4\",\"YouTu"
    ],
    "dipakai": "data lama (359)"
   },
@@ -79,24 +80,14 @@
    "dipakai": "data lama (390)"
   },
   "cld": {
-   "pages": 48,
-   "errors": 16,
-   "endpoints": 4,
-   "contoh": [
-    "/chat",
-    "/feedback",
-    "/forgot",
-    "/plugin-ai"
-   ],
+   "pages": 0,
+   "errors": 1,
+   "endpoints": 0,
+   "contoh": [],
    "err_contoh": [
-    "https://api-cloud.my.id/a/${esc(src)} -> HTTPError 404",
-    "https://api-cloud.my.id/$2 -> HTTPError 404",
-    "https://api-cloud.my.id/manhwa -> HTTPError 404"
+    "https://api-cloud.my.id/ -> URLError "
    ],
-   "sample": [
-    "https://api-cloud.my.id/feedback",
-    "  <button data-type=\"question\" onclick=\"setType('question')\">Pertanyaan</button>\n      <button data-type=\"other\" onclick=\"setType('other')\">Lainnya</button>\n    </div>\n\n    <div class=\"fb-card\">\n      <div class=\"fld\" id=\"endpointField\">\n        <label>Endpoint terkait<span class=\"star\">*</span></label>\n        <input id=\"fbEndpoint\" placeholder=\"/tiktok/downloader\">\n      </div>\n\n      <div class=\"fld\">\n        <label>Subject<span class=\"star\">*</span></label>\n        <input id=\"fbSubject\" maxlength=\"120\" placeholder=\"Ringkasan singkat masukanmu\">\n      </div>\n\n      <div class=\"fld\">\n        <label id=\"messageLabel\">Pesan tambahan (opsional)</label>\n        <textarea id=\"fbMessage\" rows=\"5"
-   ]
+   "dipakai": "data lama (4)"
   },
   "faa": {
    "pages": 0,
